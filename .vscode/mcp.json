@@ -1,0 +1,10 @@
+{
+	"servers": {
+		"my-mcp-server-42873229": {
+			"type": "stdio",
+			"command": "/Users/abhaar/dev/go/my-mcp/server/server",
+			"args": []
+		}
+	},
+	"inputs": []
+}
